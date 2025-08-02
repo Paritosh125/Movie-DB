@@ -1,0 +1,26 @@
+[
+    {
+        "id": "1",
+        "title": "Interstellar",
+        "year": 2014,
+        "rating": 8.6,
+        "poster": "https://m.media-amazon.com/images/I/61ASebTsLpL.jpg",
+        "description": "A team of explorers travel through a wormhole in space..."
+    },
+    {
+        "id": "2",
+        "title": "Inception",
+        "year": 2010,
+        "rating": 8.8,
+        "poster": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+        "description": "A thief who steals corporate secrets through dream-sharing..."
+    },
+    {
+        "id": "3",
+        "title": "The Dark Knight",
+        "year": 2008,
+        "rating": 9.0,
+        "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+        "description": "Batman faces the Joker, a criminal mastermind causing chaos in Gotham."
+    }
+]
